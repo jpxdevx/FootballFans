@@ -1,0 +1,1803 @@
+{
+    "fans": [
+    {
+        "country": "England",
+        "region": "London",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "fans": 12800000,
+        "notes": "Huge concentration of Premier League giants like Arsenal, Chelsea, and Spurs."
+    },
+
+    {
+        "country": "England",
+        "region": "North West",
+        "lat": 53.4808,
+        "lng": -2.2426,
+        "fans": 7450000,
+        "notes": "Manchester and Liverpool; the historic heartland of English football."
+    },
+
+    {
+        "country": "England",
+        "region": "West Midlands",
+        "lat": 52.4862,
+        "lng": -1.8904,
+        "fans": 4200000,
+        "notes": "Strong loyalty for Aston Villa, Wolves, and Birmingham City."
+    },
+
+    {
+        "country": "England",
+        "region": "North East",
+        "lat": 54.9783,
+        "lng": -1.6178,
+        "fans": 2150000,
+        "notes": "Newcastle and Sunderland; some of the most dedicated fans in the UK."
+    },
+
+    {
+        "country": "Scotland",
+        "region": "Central Belt",
+        "lat": 55.8642,
+        "lng": -4.2518,
+        "fans": 3900000,
+        "notes": "Home to the Old Firm (Celtic & Rangers). Highest per-capita attendance in Europe."
+    },
+
+    {
+        "country": "Scotland",
+        "region": "Aberdeen/North",
+        "lat": 57.1497,
+        "lng": -2.0943,
+        "fans": 650000,
+        "notes": "Deep regional pride for the 'Dons'."
+    },
+
+    {
+        "country": "Wales",
+        "region": "South Wales",
+        "lat": 51.4816,
+        "lng": -3.1791,
+        "fans": 1450000,
+        "notes": "Cardiff and Swansea hub; huge surge in female participation for 2026."
+    },
+
+    {
+        "country": "Wales",
+        "region": "North Wales",
+        "lat": 53.043,
+        "lng": -2.9925,
+        "fans": 480000,
+        "notes": "The Wrexham effect has made this a global tourism spot for fans."
+    },
+
+    {
+        "country": "Northern Ireland",
+        "region": "Belfast",
+        "lat": 54.5973,
+        "lng": -5.9301,
+        "fans": 720000,
+        "notes": "Windsor Park remains a fortress for the GAWA (Green and White Army)."
+    },
+    
+    {
+        "country": "China",
+        "state": "Guangdong",
+        "lat": 23.1291,
+        "lng": 113.2644,
+        "fans": 34500000,
+        "notes": "Host of the 'Red Super League'. Home to Guangzhou FC and Shenzhen Peng City."
+    },
+
+    {
+        "country": "China",
+        "state": "Jiangsu",
+        "lat": 32.0603,
+        "lng": 118.7969,
+        "fans": 31200000,
+        "notes": "Home of the 'Suchao' viral league. Highest grassroots participation in 2026."
+    },
+
+    {
+        "country": "China",
+        "state": "Beijing",
+        "lat": 39.9042,
+        "lng": 116.4074,
+        "fans": 18500000,
+        "notes": "Beijing Guoan remains the most culturally significant club in the North."
+    },
+
+    {
+        "country": "China",
+        "state": "Shanghai",
+        "lat": 31.2304,
+        "lng": 121.4737,
+        "fans": 16800000,
+        "notes": "Dual powerhouses Shanghai Port and Shenhua create a massive local rivalry."
+    },
+
+    {
+        "country": "China",
+        "state": "Shandong",
+        "lat": 36.6512,
+        "lng": 117.1201,
+        "fans": 24000000,
+        "notes": "Shandong Taishan is ranked the 'Strongest Brand' in Chinese football for 2026."
+    },
+
+    {
+        "country": "China",
+        "state": "Sichuan",
+        "lat": 30.657,
+        "lng": 104.0667,
+        "fans": 14500000,
+        "notes": "Chengdu Rongcheng has the highest average home attendance in the West."
+    },
+
+    {
+        "country": "China",
+        "state": "Liaoning",
+        "lat": 41.8057,
+        "lng": 123.4315,
+        "fans": 15200000,
+        "notes": "The 'Ironman' region. Dalian and Shenyang are historic football talent hubs."
+    },
+
+    {
+        "country": "China",
+        "state": "Zhejiang",
+        "lat": 30.2741,
+        "lng": 120.1551,
+        "fans": 11800000,
+        "notes": "High tourism-driven fandom following the 2025 sports industry guidelines."
+    },
+
+    {
+        "country": "China",
+        "state": "Henan",
+        "lat": 34.7579,
+        "lng": 113.6654,
+        "fans": 12200000,
+        "notes": "One of the most loyal 'legacy' fanbases at Hanghai Stadium."
+    },
+
+    {
+        "country": "China",
+        "state": "Yunnan",
+        "lat": 25.0406,
+        "lng": 102.7123,
+        "fans": 5400000,
+        "notes": "Yunnan Yukun is the new rising power in the Southwest plateau."
+    },
+
+    {
+        "country": "India",
+        "state": "West Bengal",
+        "lat": 22.5726,
+        "lng": 88.3639,
+        "fans": 32400000,
+        "notes": "The soul of Indian football. Home to the Kolkata Derby (Mohun Bagan vs. East Bengal)."
+    },
+
+    {
+        "country": "India",
+        "state": "Kerala",
+        "lat": 10.8505,
+        "lng": 76.2711,
+        "fans": 24500000,
+        "notes": "Unmatched fan passion; Kerala Blasters consistently lead in digital engagement."
+    },
+
+    {
+        "country": "India",
+        "state": "Maharashtra",
+        "lat": 19.076,
+        "lng": 72.8777,
+        "fans": 14200000,
+        "notes": "Mumbai City FC (City Football Group) has driven massive urban growth."
+    },
+
+    {
+        "country": "India",
+        "state": "Goa",
+        "lat": 15.2993,
+        "lng": 74.124,
+        "fans": 1100000,
+        "notes": "Highest per-capita fandom in India; football is the official state sport."
+    },
+
+    {
+        "country": "India",
+        "state": "Manipur",
+        "lat": 24.817,
+        "lng": 93.9368,
+        "fans": 2800000,
+        "notes": "The talent factory. Provides the highest number of pro players per capita."
+    },
+
+    {
+        "country": "India",
+        "state": "Assam",
+        "lat": 26.1445,
+        "lng": 91.7362,
+        "fans": 6500000,
+        "notes": "Host of the 2026 Santosh Trophy; NorthEast United hub."
+    },
+    
+    {
+        "country": "India",
+        "state": "Karnataka",
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "fans": 7800000,
+        "notes": "Bengaluru FC has created a modern, European-style 'ultras' culture."
+    },
+
+    {
+        "country": "India",
+        "state": "Mizoram",
+        "lat": 23.1645,
+        "lng": 92.9376,
+        "fans": 950000,
+        "notes": "Deeply integrated youth leagues; huge participation rates."
+    },
+
+    {
+        "country": "India",
+        "state": "Odisha",
+        "lat": 20.2961,
+        "lng": 85.8245,
+        "fans": 3200000,
+        "notes": "Rapidly growing infrastructure hub and home to Odisha FC."
+    },
+
+    {
+        "country": "India",
+        "state": "Delhi",
+        "lat": 28.6139,
+        "lng": 77.209,
+        "fans": 5400000,
+        "notes": "Significant international league viewership (EPL/La Liga)."
+    },
+    
+    {
+        "country": "Russia",
+        "state": "Moscow",
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "fans": 6800000,
+        "notes": "Home to Spartak, CSKA, Lokomotiv, and Dynamo."
+    },
+
+    {
+        "country": "Russia",
+        "state": "Saint Petersburg",
+        "lat": 59.9343,
+        "lng": 30.3351,
+        "fans": 3950000,
+        "notes": "Zenit's kingdom; the most supported single club in Russia."
+    },
+
+    {
+        "country": "Russia",
+        "state": "Krasnodar Krai",
+        "lat": 45.0355,
+        "lng": 38.9747,
+        "fans": 2100000,
+        "notes": "FC Krasnodar and Sochi; the fastest growing hub in the South."
+    },
+
+    {
+        "country": "Russia",
+        "state": "Tatarstan",
+        "lat": 55.7887,
+        "lng": 49.1221,
+        "fans": 1250000,
+        "notes": "Rubin Kazan is the pride of this republic."
+    },
+    
+    {
+        "country": "Russia",
+        "state": "Rostov Oblast",
+        "lat": 47.2357,
+        "lng": 39.7015,
+        "fans": 1100000,
+        "notes": "FC Rostov has a fierce, loyal southern following."
+    },
+
+    {
+        "country": "Russia",
+        "state": "Sverdlovsk Oblast",
+        "lat": 56.8389,
+        "lng": 60.6057,
+        "fans": 850000,
+        "notes": "Ural Yekaterinburg; the gateway to Siberian fandom."
+    },
+
+    {
+        "country": "Russia",
+        "state": "Samara Oblast",
+        "lat": 53.2415,
+        "lng": 50.2212,
+        "fans": 780000,
+        "notes": "Krylia Sovetov; a historic club with deep local roots."
+    },
+
+    {
+        "country": "Russia",
+        "state": "Kaliningrad Oblast",
+        "lat": 54.7104,
+        "lng": 20.4522,
+        "fans": 320000,
+        "notes": "Baltika; an isolated but passionate enclave of fans."
+    },
+
+    {
+        "country": "Russia",
+        "state": "Primorsky Krai",
+        "lat": 43.1155,
+        "lng": 131.8855,
+        "fans": 240000,
+        "notes": "Vladivostok hub; strong support despite the distance."
+    },
+    
+    {
+        "country": "Nigeria",
+        "state": "Lagos",
+        "lat": 6.5244,
+        "lng": 3.3792,
+        "fans": 15800000
+    },
+
+    {
+        "country": "Nigeria",
+        "state": "Kano",
+        "lat": 12.0022,
+        "lng": 8.592,
+        "fans": 9200000
+    },
+
+    {
+        "country": "Egypt",
+        "state": "Cairo",
+        "lat": 30.0444,
+        "lng": 31.2357,
+        "fans": 16800000
+    },
+
+    {
+        "country": "Egypt",
+        "state": "Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187,
+        "fans": 4100000
+    },
+
+    {
+        "country": "South Africa",
+        "state": "Gauteng",
+        "lat": -26.2708,
+        "lng": 28.1123,
+        "fans": 11500000
+    },
+
+    {
+        "country": "South Africa",
+        "state": "KwaZulu-Natal",
+        "lat": -29.8587,
+        "lng": 31.0218,
+        "fans": 7200000
+    },
+
+    {
+        "country": "Morocco",
+        "state": "Casablanca-Settat",
+        "lat": 33.5731,
+        "lng": -7.5898,
+        "fans": 6500000
+    },
+
+    {
+        "country": "Morocco",
+        "state": "Rabat-Salé-Kénitra",
+        "lat": 34.0209,
+        "lng": -6.8416,
+        "fans": 3800000
+    },
+
+    {
+        "country": "Senegal",
+        "state": "Dakar",
+        "lat": 14.7167,
+        "lng": -17.4677,
+        "fans": 4200000
+    },
+
+    {
+        "country": "Algeria",
+        "state": "Algiers",
+        "lat": 36.7538,
+        "lng": 3.0588,
+        "fans": 5100000
+    },
+
+    {
+        "country": "Ghana",
+        "state": "Greater Accra",
+        "lat": 5.6037,
+        "lng": -0.187,
+        "fans": 4800000
+    },
+
+    {
+        "country": "DR Congo",
+        "state": "Kinshasa",
+        "lat": -4.4419,
+        "lng": 15.2663,
+        "fans": 12000000
+    },
+
+    {
+        "country": "Ivory Coast",
+        "state": "Abidjan",
+        "lat": 5.36,
+        "lng": -4.0083,
+        "fans": 5900000
+    },
+
+    {
+        "country": "Ethiopia",
+        "state": "Addis Ababa",
+        "lat": 9.0192,
+        "lng": 38.7468,
+        "fans": 3500000
+    },
+
+    {
+        "country": "Tanzania",
+        "state": "Dar es Salaam",
+        "lat": -6.7924,
+        "lng": 39.2083,
+        "fans": 5200000
+    },
+
+    {
+        "country": "Cameroon",
+        "state": "Littoral (Douala)",
+        "lat": 4.0511,
+        "lng": 9.7679,
+        "fans": 3100000
+    },
+
+    {
+        "country": "Tunisia",
+        "state": "Tunis",
+        "lat": 36.8065,
+        "lng": 10.1815,
+        "fans": 2400000
+    },
+
+    {
+        "country": "Australia",
+        "state": "New South Wales",
+        "lat": -33.8688,
+        "lng": 151.2093,
+        "fans": 1850000,
+        "notes": "Home to Sydney FC and Western Sydney Wanderers."
+    },
+
+    {
+        "country": "Australia",
+        "state": "Victoria",
+        "lat": -37.8136,
+        "lng": 144.9631,
+        "fans": 1420000,
+        "notes": "Melbourne Victory and Melbourne City hub."
+    },
+
+    {
+        "country": "Australia",
+        "state": "Queensland",
+        "lat": -27.4705,
+        "lng": 153.026,
+        "fans": 890000,
+        "notes": "Brisbane Roar is the primary professional club."
+    },
+
+    {
+        "country": "Australia",
+        "state": "Western Australia",
+        "lat": -31.9505,
+        "lng": 115.8605,
+        "fans": 510000,
+        "notes": "Perth Glory has a very loyal, isolated fan base."
+    },
+
+    {
+        "country": "Australia",
+        "state": "South Australia",
+        "lat": -34.9285,
+        "lng": 138.6007,
+        "fans": 380000,
+        "notes": "Adelaide United center."
+    },
+
+    {
+        "country": "Australia",
+        "state": "Australian Capital Territory",
+        "lat": -35.2809,
+        "lng": 149.13,
+        "fans": 85000,
+        "notes": "High participation rates in Canberra."
+    },
+
+    {
+        "country": "Australia",
+        "state": "Tasmania",
+        "lat": -42.8821,
+        "lng": 147.3272,
+        "fans": 55000,
+        "notes": "Strong grass-roots and state league culture."
+    },
+
+    {
+        "country": "Australia",
+        "state": "Northern Territory",
+        "lat": -12.4634,
+        "lng": 130.8456,
+        "fans": 22000,
+        "notes": "Focused around Darwin; small but growing."
+    },
+
+    {
+        "country": "Brazil",
+        "state": "São Paulo",
+        "lat": -23.5505,
+        "lng": -46.6333,
+        "fans": 38500000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Minas Gerais",
+        "lat": -19.8157,
+        "lng": -43.9542,
+        "fans": 18200000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Rio de Janeiro",
+        "lat": -22.9068,
+        "lng": -43.1729,
+        "fans": 14800000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Bahia",
+        "lat": -12.9714,
+        "lng": -38.5014,
+        "fans": 12500000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Paraná",
+        "lat": -25.4284,
+        "lng": -49.2733,
+        "fans": 9800000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Rio Grande do Sul",
+        "lat": -30.0346,
+        "lng": -51.2177,
+        "fans": 9600000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Pernambuco",
+        "lat": -8.0539,
+        "lng": -34.8811,
+        "fans": 8100000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Ceará",
+        "lat": -3.7172,
+        "lng": -38.5433,
+        "fans": 7800000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Pará",
+        "lat": -1.4558,
+        "lng": -48.4902,
+        "fans": 7200000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Maranhão",
+        "lat": -2.5307,
+        "lng": -44.3068,
+        "fans": 6100000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Santa Catarina",
+        "lat": -27.5954,
+        "lng": -48.548,
+        "fans": 6400000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Goiás",
+        "lat": -16.6869,
+        "lng": -49.2648,
+        "fans": 5900000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Amazonas",
+        "lat": -3.119,
+        "lng": -60.0217,
+        "fans": 3500000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Paraíba",
+        "lat": -7.1195,
+        "lng": -34.845,
+        "fans": 3400000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Espírito Santo",
+        "lat": -20.3155,
+        "lng": -40.3128,
+        "fans": 3300000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Rio Grande do Norte",
+        "lat": -5.7945,
+        "lng": -35.211,
+        "fans": 2900000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Alagoas",
+        "lat": -9.6658,
+        "lng": -35.735,
+        "fans": 2800000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Mato Grosso",
+        "lat": -15.601,
+        "lng": -56.0974,
+        "fans": 3100000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Piauí",
+        "lat": -5.0892,
+        "lng": -42.8016,
+        "fans": 2700000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Distrito Federal",
+        "lat": -15.7939,
+        "lng": -47.8828,
+        "fans": 2600000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Mato Grosso do Sul",
+        "lat": -20.4697,
+        "lng": -54.6201,
+        "fans": 2300000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Sergipe",
+        "lat": -10.9472,
+        "lng": -37.0731,
+        "fans": 1900000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Rondônia",
+        "lat": -8.7612,
+        "lng": -63.9039,
+        "fans": 1400000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Tocantins",
+        "lat": -10.2491,
+        "lng": -48.3243,
+        "fans": 1300000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Acre",
+        "lat": -9.9754,
+        "lng": -67.8106,
+        "fans": 720000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Amapá",
+        "lat": 0.034,
+        "lng": -51.0694,
+        "fans": 680000
+    },
+
+    {
+        "country": "Brazil",
+        "state": "Roraima",
+        "lat": 2.8235,
+        "lng": -60.6758,
+        "fans": 520000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Aguascalientes",
+        "lat": 21.8853,
+        "lng": -102.2916,
+        "fans": 1050000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Baja California",
+        "lat": 30.8406,
+        "lng": -115.2838,
+        "fans": 2850000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Baja California Sur",
+        "lat": 26.0444,
+        "lng": -111.6661,
+        "fans": 580000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Campeche",
+        "lat": 19.3134,
+        "lng": -90.5252,
+        "fans": 680000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Chiapas",
+        "lat": 16.7569,
+        "lng": -93.1292,
+        "fans": 3950000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Chihuahua",
+        "lat": 28.633,
+        "lng": -106.0691,
+        "fans": 2750000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Coahuila",
+        "lat": 27.0587,
+        "lng": -101.7068,
+        "fans": 2350000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Colima",
+        "lat": 19.1223,
+        "lng": -103.7378,
+        "fans": 550000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Durango",
+        "lat": 24.0277,
+        "lng": -104.6532,
+        "fans": 1350000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Guanajuato",
+        "lat": 21.019,
+        "lng": -101.2574,
+        "fans": 4550000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Guerrero",
+        "lat": 17.4392,
+        "lng": -99.5451,
+        "fans": 2550000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Hidalgo",
+        "lat": 20.0911,
+        "lng": -98.7624,
+        "fans": 2250000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Jalisco",
+        "lat": 20.6595,
+        "lng": -103.3494,
+        "fans": 6250000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Mexico City",
+        "lat": 19.4326,
+        "lng": -99.1332,
+        "fans": 16500000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Mexico State",
+        "lat": 19.3502,
+        "lng": -99.6449,
+        "fans": 12800000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Michoacán",
+        "lat": 19.5665,
+        "lng": -101.7068,
+        "fans": 3450000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Morelos",
+        "lat": 18.6813,
+        "lng": -99.1013,
+        "fans": 1450000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Nayarit",
+        "lat": 21.7514,
+        "lng": -104.8455,
+        "fans": 920000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Nuevo León",
+        "lat": 25.5922,
+        "lng": -99.9962,
+        "fans": 4250000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Oaxaca",
+        "lat": 17.0732,
+        "lng": -96.7266,
+        "fans": 3100000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Puebla",
+        "lat": 19.0414,
+        "lng": -98.2063,
+        "fans": 4850000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Querétaro",
+        "lat": 20.5888,
+        "lng": -100.3899,
+        "fans": 1750000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Quintana Roo",
+        "lat": 19.1817,
+        "lng": -88.4791,
+        "fans": 1350000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "San Luis Potosí",
+        "lat": 22.1565,
+        "lng": -100.9855,
+        "fans": 2050000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Sinaloa",
+        "lat": 25.1721,
+        "lng": -107.4795,
+        "fans": 2250000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Sonora",
+        "lat": 29.2972,
+        "lng": -110.3309,
+        "fans": 2150000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Tabasco",
+        "lat": 17.8409,
+        "lng": -92.6189,
+        "fans": 1750000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Tamaulipas",
+        "lat": 24.2669,
+        "lng": -98.8363,
+        "fans": 2650000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Tlaxcala",
+        "lat": 19.3182,
+        "lng": -98.2375,
+        "fans": 980000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Veracruz",
+        "lat": 19.1738,
+        "lng": -96.1342,
+        "fans": 5950000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Yucatán",
+        "lat": 20.7099,
+        "lng": -89.0943,
+        "fans": 1650000
+    },
+
+    {
+        "country": "Mexico",
+        "state": "Zacatecas",
+        "lat": 22.7709,
+        "lng": -102.5832,
+        "fans": 1150000
+    },
+
+    {
+        "country": "USA",
+        "state": "Alabama",
+        "lat": 32.3182,
+        "lng": -86.9023,
+        "fans": 850000
+    },
+
+    {
+        "country": "USA",
+        "state": "Alaska",
+        "lat": 63.5888,
+        "lng": -154.4931,
+        "fans": 95000
+    },
+
+    {
+        "country": "USA",
+        "state": "Arizona",
+        "lat": 34.0489,
+        "lng": -111.0937,
+        "fans": 1850000
+    },
+
+    {
+        "country": "USA",
+        "state": "Arkansas",
+        "lat": 35.201,
+        "lng": -91.8318,
+        "fans": 520000
+    },
+
+    {
+        "country": "USA",
+        "state": "California",
+        "lat": 36.7783,
+        "lng": -119.4179,
+        "fans": 15800000
+    },
+
+    {
+        "country": "USA",
+        "state": "Colorado",
+        "lat": 39.5501,
+        "lng": -105.7821,
+        "fans": 1450000
+    },
+
+    {
+        "country": "USA",
+        "state": "Connecticut",
+        "lat": 41.6032,
+        "lng": -73.0877,
+        "fans": 880000
+    },
+
+    {
+        "country": "USA",
+        "state": "Delaware",
+        "lat": 38.9108,
+        "lng": -75.5277,
+        "fans": 210000
+    },
+
+    {
+        "country": "USA",
+        "state": "District of Columbia",
+        "lat": 38.9059,
+        "lng": -77.0334,
+        "fans": 680000
+    },
+
+    {
+        "country": "USA",
+        "state": "Florida",
+        "lat": 27.6648,
+        "lng": -81.5158,
+        "fans": 12400000
+    },
+
+    {
+        "country": "USA",
+        "state": "Georgia",
+        "lat": 32.1574,
+        "lng": -82.9071,
+        "fans": 3100000
+    },
+
+    {
+        "country": "USA",
+        "state": "Hawaii",
+        "lat": 19.8987,
+        "lng": -155.6659,
+        "fans": 240000
+    },
+
+    {
+        "country": "USA",
+        "state": "Idaho",
+        "lat": 44.0682,
+        "lng": -114.742,
+        "fans": 280000
+    },
+
+    {
+        "country": "USA",
+        "state": "Illinois",
+        "lat": 40.6331,
+        "lng": -89.3985,
+        "fans": 3200000
+    },
+
+    {
+        "country": "USA",
+        "state": "Indiana",
+        "lat": 40.5512,
+        "lng": -85.6024,
+        "fans": 1100000
+    },
+
+    {
+        "country": "USA",
+        "state": "Iowa",
+        "lat": 41.878,
+        "lng": -93.0977,
+        "fans": 580000
+    },
+
+    {
+        "country": "USA",
+        "state": "Kansas",
+        "lat": 39.0119,
+        "lng": -98.4842,
+        "fans": 850000
+    },
+
+    {
+        "country": "USA",
+        "state": "Kentucky",
+        "lat": 37.8393,
+        "lng": -84.27,
+        "fans": 720000
+    },
+
+    {
+        "country": "USA",
+        "state": "Louisiana",
+        "lat": 31.2448,
+        "lng": -92.145,
+        "fans": 850000
+    },
+
+    {
+        "country": "USA",
+        "state": "Maine",
+        "lat": 45.2538,
+        "lng": -69.4455,
+        "fans": 190000
+    },
+
+    {
+        "country": "USA",
+        "state": "Maryland",
+        "lat": 39.0458,
+        "lng": -76.6413,
+        "fans": 1650000
+    },
+
+    {
+        "country": "USA",
+        "state": "Massachusetts",
+        "lat": 42.4072,
+        "lng": -71.3824,
+        "fans": 2200000
+    },
+
+    {
+        "country": "USA",
+        "state": "Michigan",
+        "lat": 44.3148,
+        "lng": -85.6024,
+        "fans": 1950000
+    },
+
+    {
+        "country": "USA",
+        "state": "Minnesota",
+        "lat": 46.7296,
+        "lng": -94.6859,
+        "fans": 1350000
+    },
+
+    {
+        "country": "USA",
+        "state": "Mississippi",
+        "lat": 32.3547,
+        "lng": -89.3985,
+        "fans": 420000
+    },
+
+    {
+        "country": "USA",
+        "state": "Missouri",
+        "lat": 37.9643,
+        "lng": -91.8318,
+        "fans": 1400000
+    },
+
+    {
+        "country": "USA",
+        "state": "Montana",
+        "lat": 46.8797,
+        "lng": -110.3626,
+        "fans": 140000
+    },
+
+    {
+        "country": "USA",
+        "state": "Nebraska",
+        "lat": 41.4925,
+        "lng": -99.9018,
+        "fans": 320000
+    },
+
+    {
+        "country": "USA",
+        "state": "Nevada",
+        "lat": 38.8026,
+        "lng": -116.4194,
+        "fans": 880000
+    },
+
+    {
+        "country": "USA",
+        "state": "New Hampshire",
+        "lat": 43.1939,
+        "lng": -71.5724,
+        "fans": 240000
+    },
+
+    {
+        "country": "USA",
+        "state": "New Jersey",
+        "lat": 40.0583,
+        "lng": -74.4057,
+        "fans": 2900000
+    },
+
+    {
+        "country": "USA",
+        "state": "New Mexico",
+        "lat": 34.9727,
+        "lng": -105.0324,
+        "fans": 480000
+    },
+
+    {
+        "country": "USA",
+        "state": "New York",
+        "lat": 43.2994,
+        "lng": -74.2179,
+        "fans": 5800000
+    },
+
+    {
+        "country": "USA",
+        "state": "North Carolina",
+        "lat": 35.7596,
+        "lng": -79.0193,
+        "fans": 2400000
+    },
+
+    {
+        "country": "USA",
+        "state": "North Dakota",
+        "lat": 47.5515,
+        "lng": -101.002,
+        "fans": 95000
+    },
+
+    {
+        "country": "USA",
+        "state": "Ohio",
+        "lat": 40.4173,
+        "lng": -82.9071,
+        "fans": 2450000
+    },
+
+    {
+        "country": "USA",
+        "state": "Oklahoma",
+        "lat": 35.0078,
+        "lng": -97.0929,
+        "fans": 780000
+    },
+
+    {
+        "country": "USA",
+        "state": "Oregon",
+        "lat": 43.8041,
+        "lng": -120.5542,
+        "fans": 1100000
+    },
+
+    {
+        "country": "USA",
+        "state": "Pennsylvania",
+        "lat": 41.2033,
+        "lng": -77.1945,
+        "fans": 3100000
+    },
+
+    {
+        "country": "USA",
+        "state": "Rhode Island",
+        "lat": 41.5801,
+        "lng": -71.4774,
+        "fans": 240000
+    },
+
+    {
+        "country": "USA",
+        "state": "South Carolina",
+        "lat": 33.8361,
+        "lng": -81.1637,
+        "fans": 1050000
+    },
+    
+    {
+        "country": "USA",
+        "state": "South Dakota",
+        "lat": 43.9695,
+        "lng": -99.9018,
+        "fans": 110000
+    },
+
+    {
+        "country": "USA",
+        "state": "Tennessee",
+        "lat": 35.5175,
+        "lng": -86.5804,
+        "fans": 1600000
+    },
+
+    {
+        "country": "USA",
+        "state": "Texas",
+        "lat": 31.9686,
+        "lng": -99.9018,
+        "fans": 11200000
+    },
+
+    {
+        "country": "USA",
+        "state": "Utah",
+        "lat": 39.321,
+        "lng": -111.0937,
+        "fans": 850000
+    },
+
+    {
+        "country": "USA",
+        "state": "Vermont",
+        "lat": 44.5588,
+        "lng": -72.5778,
+        "fans": 85000
+    },
+
+    {
+        "country": "USA",
+        "state": "Virginia",
+        "lat": 37.4316,
+        "lng": -78.6569,
+        "fans": 2100000
+    },
+
+    {
+        "country": "USA",
+        "state": "Washington",
+        "lat": 47.7511,
+        "lng": -120.7401,
+        "fans": 2800000
+    },
+
+    {
+        "country": "USA",
+        "state": "West Virginia",
+        "lat": 38.5976,
+        "lng": -80.4549,
+        "fans": 240000
+    },
+
+    {
+        "country": "USA",
+        "state": "Wisconsin",
+        "lat": 43.7844,
+        "lng": -88.7879,
+        "fans": 950000
+    },
+
+    {
+        "country": "USA",
+        "state": "Wyoming",
+        "lat": 43.076,
+        "lng": -107.2903,
+        "fans": 65000
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "Ontario", 
+        "lat": 43.6532, 
+        "lng": -79.3832, 
+        "fans": 6300000, 
+        "notes": "Host city Toronto (BMO Field). Canada's largest fan base."
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "British Columbia", 
+        "lat": 49.2827, 
+        "lng": -123.1207, 
+        "fans": 2100000, 
+        "notes": "Host city Vancouver (BC Place). Very high per-capita interest." 
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "Quebec", 
+        "lat": 45.5017, 
+        "lng": -73.5673, 
+        "fans": 3400000, 
+        "notes": "Montreal is a major footballing hub with a long history." 
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "Alberta", 
+        "lat": 53.5461, 
+        "lng": -113.4938, 
+        "fans": 1800000, 
+        "notes": "Calgary and Edmonton have large youth participation." 
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "Manitoba", 
+        "lat": 49.8951, 
+        "lng": -97.1384, 
+        "fans": 450000, 
+        "notes": "Winnipeg has a growing CPL presence." 
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "Nova Scotia", 
+        "lat": 44.6488, 
+        "lng": -63.5752, 
+        "fans": 320000, 
+        "notes": "Halifax is the heart of Atlantic Canadian football." 
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "Saskatchewan", 
+        "lat": 50.4452, 
+        "lng": -104.6189, 
+        "fans": 280000, 
+        "notes": "Growing interest in professional leagues." 
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "New Brunswick", 
+        "lat": 45.9636, 
+        "lng": -66.6431, 
+        "fans": 140000, 
+        "notes": "Primarily youth and amateur leagues." 
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "Newfoundland and Labrador", 
+        "lat": 47.5615, 
+        "lng": -52.7126, 
+        "fans": 110000, 
+        "notes": "Strong local club traditions." 
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "Prince Edward Island", 
+        "lat": 46.2382, 
+        "lng": -63.1297, 
+        "fans": 35000, 
+        "notes": "Small but dedicated soccer community." 
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "Yukon", 
+        "lat": 60.7212, 
+        "lng": -135.0568, 
+        "fans": 12000, 
+        "notes": "High indoor soccer participation in winter." 
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "Northwest Territories", 
+        "lat": 62.4540, 
+        "lng": -114.3718, 
+        "fans": 9000, 
+        "notes": "Fandom spread across small northern communities." 
+    },
+
+    { 
+        "country": "Canada", 
+        "state": "Nunavut", 
+        "lat": 63.7467, 
+        "lng": -68.5170, 
+        "fans": 6500, 
+        "notes": "Rising interest among youth populations." 
+    },
+
+    {
+        "country": "Greenland",
+        "state": "Sermersooq (Capital Region)",
+        "lat": 64.1814,
+        "lng": -51.6942,
+        "fans": 2300,
+        "notes": "Home to Nuuk and the national stadium."
+    },
+
+    {
+        "country": "Greenland",
+        "state": "Avannaata",
+        "lat": 69.2167,
+        "lng": -51.1000,
+        "fans": 1100,
+        "notes": "Includes Ilulissat; famous for matches near icebergs."
+    },
+
+    {
+        "country": "Greenland",
+        "state": "Qeqqata",
+        "lat": 66.9389,
+        "lng": -53.6722,
+        "fans": 950,
+        "notes": "Strong football culture in Sisimiut and Maniitsoq."
+    },
+
+    {
+        "country": "Greenland",
+        "state": "Qeqertalik",
+        "lat": 68.7097,
+        "lng": -52.8694,
+        "fans": 650,
+        "notes": "Based around Aasiaat and the Disko Bay area."
+    },
+
+    {
+        "country": "Greenland",
+        "state": "Kujalleq",
+        "lat": 60.7222,
+        "lng": -46.0403,
+        "fans": 600,
+        "notes": "Southernmost region; includes Qaqortoq."
+    },
+
+    {
+        "country": "Greenland",
+        "state": "Northeast Greenland National Park",
+        "lat": 75.0000,
+        "lng": -30.0000,
+        "fans": 5,
+        "notes": "Virtually uninhabited; researchers only."
+    },
+
+    { 
+        "country": "India", 
+        "state": "Goa",
+        "lat": 15.2993, 
+        "lng": 74.1240, 
+        "fans": 1200000 
+    },
+
+    { 
+        "country": "India", 
+        "state": "Kerala", 
+        "lat": 10.8505, 
+        "lng": 76.2711, 
+        "fans": 24000000 
+    },
+
+    { 
+        "country": "India", 
+        "state": "West Bengal", 
+        "lat": 22.9868, 
+        "lng": 87.8550, 
+        "fans": 32000000 
+    },
+
+    { 
+        "country": "India", 
+        "state": "Maharashtra", 
+        "lat": 19.7515, 
+        "lng": 75.7139, 
+        "fans": 18500000 
+    },
+
+    { 
+        "country": "United States", 
+        "state": "California", 
+        "lat": 36.7783, 
+        "lng": -119.4179, 
+        "fans": 15800000 
+    },
+
+    { 
+        "country": "United States", 
+        "state": "Florida", 
+        "lat": 27.6648, 
+        "lng": -81.5158, 
+        "fans": 12400000 
+    },
+
+    { 
+        "country": "Brazil", 
+        "state": "São Paulo", 
+        "lat": -23.5505, 
+        "lng": -46.6333, 
+        "fans": 38100000 
+    },
+
+    { 
+        "country": "Brazil", 
+        "state": "Rio de Janeiro", 
+        "lat": -22.9068, 
+        "lng": -43.1729, 
+        "fans": 14200000 
+    },
+
+    { 
+        "country": "United Kingdom", 
+        "state": "Greater London", 
+        "lat": 51.5074, 
+        "lng": -0.1278, 
+        "fans": 7200000 
+    },
+
+    { 
+        "country": "Spain", 
+        "state": "Madrid", 
+        "lat": 40.4168, 
+        "lng": -3.7038, 
+        "fans": 5200000 
+    },
+
+    { 
+        "country": "Spain", 
+        "state": "Catalonia", 
+        "lat": 41.3851, 
+        "lng": 2.1734, 
+        "fans": 6100000 
+    },
+
+    { 
+        "country": "China", 
+        "state": "Guangdong", 
+        "lat": 23.3790, 
+        "lng": 113.7633, 
+        "fans": 28000000 
+    },
+
+    { 
+        "country": "China", 
+        "state": "Jiangsu", 
+        "lat": 32.9711, 
+        "lng": 119.4550, 
+        "fans": 22000000 
+    },
+
+    { 
+        "country": "Nigeria", 
+        "state": "Lagos", 
+        "lat": 6.5244, 
+        "lng": 3.3792, 
+        "fans": 15400000 
+    },
+
+    { 
+        "country": "Mexico", 
+        "state": "Mexico City", 
+        "lat": 19.4326, 
+        "lng": -99.1332, 
+        "fans": 18200000 
+    },
+
+    { 
+        "country": "Germany", 
+        "state": "North Rhine-Westphalia", 
+        "lat": 51.2277, 
+        "lng": 6.7735, 
+        "fans": 12100000 
+    },
+
+    { 
+        "country": "Argentina", 
+        "state": "Buenos Aires", 
+        "lat": -34.6037, 
+        "lng": -58.3816, 
+        "fans": 13500000 
+    },
+    
+    { 
+        "country": "Egypt", 
+        "state": "Cairo", 
+        "lat": 30.0444, 
+        "lng": 31.2357, 
+        "fans": 16500000 
+    },
+
+    { 
+        "country": "France", 
+        "state": "Île-de-France", 
+        "lat": 48.8566, 
+        "lng": 2.3522, 
+        "fans": 9100000 
+    },
+
+    { 
+        "country": "Japan", 
+        "state": "Tokyo", 
+        "lat": 35.6895, 
+        "lng": 139.6917, 
+        "fans": 8200000 
+    },
+
+    { 
+        "country": "Saudi Arabia", 
+        "state": "Riyadh", 
+        "lat": 24.7136, 
+        "lng": 46.6753, 
+        "fans": 6800000 
+    },
+
+    { 
+        "country": "Indonesia", 
+        "state": "West Java", 
+        "lat": -6.9175, 
+        "lng": 107.6191, 
+        "fans": 31000000 
+    },
+
+    { 
+        "country": "Italy", 
+        "state": "Lombardy", 
+        "lat": 45.4642, 
+        "lng": 9.1885, 
+        "fans": 7400000 
+    },
+
+    { 
+        "country": "South Africa", 
+        "state": "Gauteng", 
+        "lat": -26.2708, 
+        "lng": 28.1123, 
+        "fans": 11200000 
+    },
+
+    { 
+        "country": "Australia", 
+        "state": "Victoria", 
+        "lat": -37.8136, 
+        "lng": 144.9631, 
+        "fans": 2900000 
+    }
+]}
